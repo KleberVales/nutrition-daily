@@ -224,5 +224,5 @@ Suggestions and pull requests are welcome.
 🏆 **OCI Architect Associate**  
 🏆 **OCA – Java SE 7 Programmer | MTA – Software Development Fundamentals**  
 🏆 **OCI AI Foundations Associate | Agentic AI Certified Fundations Associate**  
-🏆 **Scrum
+🏆 
 
