@@ -226,6 +226,6 @@ Suggestions and pull requests are welcome.
 🏆 **OCI AI Foundations Associate | Agentic AI Certified Foundations Associate**  
 🏆 **Scrum Fundamentals Certified (SFC™)**
 
-© 2023 
+© 2026 <a href="https://github.com/KleberVales">Kleber Vales</a>. All rights reserved.
 
 
