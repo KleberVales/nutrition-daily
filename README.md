@@ -225,3 +225,7 @@ Suggestions and pull requests are welcome.
 🏆 **OCA – Java SE 7 Programmer | MTA – Software Development Fundamentals**  
 🏆 **OCI AI Foundations Associate | Agentic AI Certified Foundations Associate**  
 🏆 **Scrum Fundamentals Certified (SFC™)**
+
+© 2023 
+
+
