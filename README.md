@@ -206,6 +206,6 @@ Suggestions and pull requests are welcome.
 
 ---
 
-© 2026 <a href="https://github.com/KleberVales">Kleber Vales</a> • Email: klebervales.dev@gmail.com • LinkedIn: [linkedin.com/in/kleber-vales](https://www.linkedin.com/in/kleber-vales)
+© 2023 <a href="https://github.com/KleberVales">Kleber Vales</a> • Email: klebervales.dev@gmail.com • LinkedIn: [linkedin.com/in/kleber-vales](https://www.linkedin.com/in/kleber-vales)
 
 
